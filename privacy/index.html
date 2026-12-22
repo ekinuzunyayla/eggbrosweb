@@ -99,6 +99,7 @@
 
 <h3 id="en-wallet">Diamonds</h3>
 <p>Diamonds are the game’s currency for skins. Your diamond wallet is kept on our server under the same random player identifier: your balance, a list of the diamonds you received and spent with their dates, and the skins you bought with them. The game also creates a secret key on your device that proves the wallet is yours; the server keeps only a one-way hash of it.</p>
+<p><strong>Google Play Games link (Android):</strong> in versions of the game that offer it, the wallet can be linked to your Google Play Games account, so your diamonds come back after a reinstall or on a new phone. This happens when you press the link button in the store, or by itself when you are signed in to Play Games and the wallet on your device is empty and not linked yet. The game gets a one-time code from Google and sends it to our server, which uses it to ask Google for your Play Games player ID. We store only a one-way hash of that ID with your wallet; the code is not stored, and we don’t receive your name, email address or friends. If you confirm merging two wallets, their diamonds, skins and purchase records are joined into one.</p>
 
 <h3>Purchases</h3>
 <p>Diamond packs are bought through the store, and the store handles the payment. We never see your payment details. To credit a pack, the game sends our server the product and the store’s purchase token; the server checks the token with Google Play and keeps the token, the product, the number of diamonds, the date and your random player identifier, so each purchase is paid out exactly once.</p>
@@ -107,7 +108,7 @@
 <p>When you host or join an online game, the game signs in to Epic Online Services (EOS) with an anonymous identifier created for your device. No Epic account, name or email is needed. Your device’s operating system and model name (for example “Android Pixel 8”) are sent with it, and the model name is shown as its display name. To connect the two players, EOS processes your IP address and relays game traffic when a direct connection isn’t possible. Epic Games processes this under the <a href="https://www.epicgames.com/site/privacypolicy">Epic Games Privacy Policy</a>. If you only play single-player, the game doesn’t connect to EOS.</p>
 
 <h3>Achievements and game services</h3>
-<p>If you are signed in to Game Center (Apple), Google Play Games or Steam, the game reports your achievements (and, once they exist, leaderboard scores) to that service, which handles them under its own privacy policy. We don’t receive your account details from it.</p>
+<p>If you are signed in to Game Center (Apple), Google Play Games or Steam, the game reports your achievements (and, once they exist, leaderboard scores) to that service, which handles them under its own privacy policy. The only thing we receive from it is the Play Games player ID described under <a href="#en-wallet">Diamonds</a>, when a wallet is linked.</p>
 
 <h3>Notifications (mobile)</h3>
 <p>The game can remind you of an unfinished run or a goal you haven’t reached yet. Reminders are scheduled on your device from your own progress; nothing is sent to us or to a notification server. The game asks for permission after your first finished run, and you can turn reminders off in Settings.</p>
@@ -129,7 +130,7 @@
 <thead><tr><th>Service</th><th>What</th><th>When</th></tr></thead>
 <tbody>
 <tr><td>Mindoria Studio (Cloudflare)</td><td>Usage data, survey answers, bug reports, country code</td><td>Usage data on (see above); when you send a survey or report</td></tr>
-<tr><td>Mindoria Studio (Cloudflare)</td><td>Random player identifier, nickname, run results, diamond wallet, purchase token</td><td>Leaderboards, diamonds and diamond packs</td></tr>
+<tr><td>Mindoria Studio (Cloudflare)</td><td>Random player identifier, nickname, run results, diamond wallet, purchase token, hash of the Play Games player ID (if linked)</td><td>Leaderboards, diamonds and diamond packs</td></tr>
 <tr><td>Google AdMob</td><td>Advertising ID, IP address, device and ad interaction data</td><td>Free mobile version</td></tr>
 <tr><td>Appodeal and its ad networks, AppsFlyer, Meta</td><td>Advertising ID, IP address, device and ad interaction data, install referrer, app opens</td><td>Older Android versions only</td></tr>
 <tr><td>Epic Games (EOS)</td><td>Anonymous device identifier, OS and device model, IP address</td><td>Online co-op</td></tr>
@@ -161,7 +162,7 @@
 <ul>
 <li><strong>On your device:</strong> progress, settings and records waiting to be sent are deleted when you uninstall the game.</li>
 <li><strong>On our server:</strong> usage data, survey answers and bug reports are deleted automatically after at most 24 months. Because usage data is linked only to a random identifier, we can’t tell which records are yours; turning usage data off stops new ones.</li>
-<li><strong>Leaderboard and diamonds:</strong> leaderboard results, the wallet and purchase records are kept until you ask us to delete them. Write to us with your nickname as the leaderboard shows it, and the board, hero and score of one of your runs, so we can find the right records. Deleting the wallet also deletes your diamonds and the skins bought with them, and can’t be undone.</li>
+<li><strong>Leaderboard and diamonds:</strong> leaderboard results, the wallet, its Play Games link and purchase records are kept until you ask us to delete them. Write to us with your nickname as the leaderboard shows it, and the board, hero and score of one of your runs, so we can find the right records. Deleting the wallet also deletes your diamonds and the skins bought with them, and can’t be undone.</li>
 <li><strong>EOS:</strong> the anonymous EOS identifier and the device model linked to it are kept by Epic Online Services until deletion is requested.</li>
 <li><strong>AdMob (and Appodeal, AppsFlyer and Meta in older Android versions):</strong> each keeps its data under its own retention rules; you can reset or delete your advertising ID in your device settings.</li>
 </ul>
@@ -253,6 +254,7 @@
 
 <h3 id="tr-wallet">Elmaslar</h3>
 <p>Elmas, oyunun skin almak için kullanılan para birimidir. Elmas cüzdanınız sunucumuzda aynı rastgele oyuncu kimliğiyle tutulur: bakiyeniz, aldığınız ve harcadığınız elmasların tarihli listesi ve elmasla aldığınız skinler. Oyun ayrıca cihazınızda, cüzdanın size ait olduğunu kanıtlayan gizli bir anahtar üretir; sunucu bunun yalnızca geri çevrilemeyen özetini saklar.</p>
+<p><strong>Google Play Games bağlantısı (Android):</strong> bunu sunan oyun sürümlerinde cüzdan Google Play Games hesabınıza bağlanabilir; böylece oyunu yeniden kurunca ya da telefon değiştirince elmaslarınız geri gelir. Bağlantı, mağazadaki bağlama düğmesine bastığınızda ya da Play Games’e giriş yapmışsanız ve cihazınızdaki cüzdan boş ve henüz bağlanmamışsa kendiliğinden kurulur. Oyun Google’dan tek kullanımlık bir kod alıp sunucumuza gönderir; sunucu bununla Google’a Play Games oyuncu kimliğinizi sorar. Cüzdanınızla birlikte bu kimliğin yalnızca geri çevrilemeyen özetini saklarız; kod saklanmaz, adınızı, e-posta adresinizi ya da arkadaşlarınızı almayız. İki cüzdanı birleştirmeyi onaylarsanız elmasları, skinleri ve satın alma kayıtları tek cüzdanda toplanır.</p>
 
 <h3>Satın almalar</h3>
 <p>Elmas paketleri mağazadan alınır, ödemeyi mağaza yürütür. Ödeme bilgilerinizi hiçbir zaman görmeyiz. Paketin elmaslarını verebilmek için oyun, ürünü ve mağazanın satın alma belirtecini sunucumuza gönderir; sunucu belirteci Google Play’e sorarak doğrular ve her satın almanın tam olarak bir kez ödenmesi için belirteci, ürünü, elmas sayısını, tarihi ve rastgele oyuncu kimliğinizi saklar.</p>
@@ -261,7 +263,7 @@
 <p>Online bir oyun kurduğunuzda ya da katıldığınızda oyun, cihazınız için oluşturulan anonim bir kimlikle Epic Online Services’e (EOS) bağlanır. Epic hesabı, ad ya da e-posta gerekmez. Kimlikle birlikte cihazınızın işletim sistemi ve model adı (ör. “Android Pixel 8”) gönderilir, model adı görünen ad olarak kullanılır. İki oyuncuyu bağlamak için EOS IP adresinizi işler ve doğrudan bağlantı kurulamazsa oyun trafiğini aktarır. Epic Games bunları <a href="https://www.epicgames.com/site/tr/privacypolicy">Epic Games Gizlilik Politikası</a> kapsamında işler. Yalnızca tek oyunculu oynarsanız oyun EOS’a bağlanmaz.</p>
 
 <h3>Başarımlar ve oyun servisleri</h3>
-<p>Game Center (Apple), Google Play Games ya da Steam’e giriş yaptıysanız oyun başarımlarınızı (ve skor tabloları geldiğinde skorlarınızı) o servise bildirir; servis bunları kendi gizlilik politikasıyla işler. Hesap bilgilerinizi o servisten almayız.</p>
+<p>Game Center (Apple), Google Play Games ya da Steam’e giriş yaptıysanız oyun başarımlarınızı (ve skor tabloları geldiğinde skorlarınızı) o servise bildirir; servis bunları kendi gizlilik politikasıyla işler. O servisten aldığımız tek şey, cüzdan bağlandığında <a href="#tr-wallet">Elmaslar</a> bölümünde anlatılan Play Games oyuncu kimliğidir.</p>
 
 <h3>Bildirimler (mobil)</h3>
 <p>Oyun size yarım kalmış bir run’ı ya da henüz ulaşmadığınız bir hedefi hatırlatabilir. Hatırlatmalar kendi ilerlemenizden yola çıkarak cihazınızda kurulur; bize ya da bir bildirim sunucusuna hiçbir şey gönderilmez. Oyun izni ilk bitmiş run’ınızdan sonra ister, hatırlatmaları Ayarlar’dan kapatabilirsiniz.</p>
@@ -283,7 +285,7 @@
 <thead><tr><th>Hizmet</th><th>Ne</th><th>Ne zaman</th></tr></thead>
 <tbody>
 <tr><td>Mindoria Studio (Cloudflare)</td><td>Kullanım verisi, anket cevapları, hata bildirimleri, ülke kodu</td><td>Kullanım verisi açıkken (yukarıda); anket ya da bildirim gönderdiğinizde</td></tr>
-<tr><td>Mindoria Studio (Cloudflare)</td><td>Rastgele oyuncu kimliği, takma ad, run sonuçları, elmas cüzdanı, satın alma belirteci</td><td>Sıralamalar, elmaslar ve elmas paketleri</td></tr>
+<tr><td>Mindoria Studio (Cloudflare)</td><td>Rastgele oyuncu kimliği, takma ad, run sonuçları, elmas cüzdanı, satın alma belirteci, Play Games oyuncu kimliğinin özeti (bağlandıysa)</td><td>Sıralamalar, elmaslar ve elmas paketleri</td></tr>
 <tr><td>Google AdMob</td><td>Reklam kimliği, IP adresi, cihaz ve reklam etkileşimi verileri</td><td>Ücretsiz mobil sürüm</td></tr>
 <tr><td>Appodeal ve reklam ağları, AppsFlyer, Meta</td><td>Reklam kimliği, IP adresi, cihaz ve reklam etkileşimi verileri, kurulum yönlendiricisi, oyunun açılışları</td><td>Yalnızca eski Android sürümleri</td></tr>
 <tr><td>Epic Games (EOS)</td><td>Anonim cihaz kimliği, işletim sistemi ve cihaz modeli, IP adresi</td><td>Online co-op</td></tr>
@@ -315,7 +317,7 @@
 <ul>
 <li><strong>Cihazınızda:</strong> ilerleme, ayarlar ve gönderilmeyi bekleyen kayıtlar oyunu kaldırdığınızda silinir.</li>
 <li><strong>Sunucumuzda:</strong> kullanım verisi, anket cevapları ve hata bildirimleri en geç 24 ay sonra kendiliğinden silinir. Kullanım verisi yalnızca rastgele bir kimliğe bağlı olduğu için hangi kayıtların size ait olduğunu bilemeyiz; kullanım verisini kapatmak yenilerini durdurur.</li>
-<li><strong>Sıralama ve elmaslar:</strong> sıralama sonuçları, cüzdan ve satın alma kayıtları silinmelerini isteyene kadar tutulur. Doğru kayıtları bulabilmemiz için takma adınızı sıralamada göründüğü gibi ve bir run’ınızın sıralamasını, kahramanını ve skorunu yazın. Cüzdanı silmek elmaslarınızı ve onlarla alınan skinleri de siler ve geri alınamaz.</li>
+<li><strong>Sıralama ve elmaslar:</strong> sıralama sonuçları, cüzdan, Play Games bağlantısı ve satın alma kayıtları silinmelerini isteyene kadar tutulur. Doğru kayıtları bulabilmemiz için takma adınızı sıralamada göründüğü gibi ve bir run’ınızın sıralamasını, kahramanını ve skorunu yazın. Cüzdanı silmek elmaslarınızı ve onlarla alınan skinleri de siler ve geri alınamaz.</li>
 <li><strong>EOS:</strong> anonim EOS kimliği ve ona bağlı cihaz modeli, silinmesi istenene kadar Epic Online Services’te tutulur.</li>
 <li><strong>AdMob (eski Android sürümlerinde ayrıca Appodeal, AppsFlyer ve Meta):</strong> her biri verilerini kendi saklama kurallarıyla tutar; reklam kimliğinizi cihaz ayarlarından sıfırlayabilir ya da silebilirsiniz.</li>
 </ul>
