@@ -26,14 +26,14 @@
 <!-- ============================ ENGLISH ============================ -->
 <article class="legal doc" lang="en">
 <h1>Privacy policy</h1>
-<p class="updated">Last updated: 7 December 2026</p>
+<p class="updated">Last updated: 22 December 2026</p>
 <p>Eggbros Together (“the game”) is made by Mindoria Studio (“we”, “us”). We decide how the information below is used, so we are its data controller. This policy explains what the game uses, why, who processes it and how you control it. It covers the game on iPhone, iPad, Android, PC and Mac, and this website.</p>
 
 <section class="summary" aria-labelledby="en-summary">
 <h2 id="en-summary">The short version</h2>
 <ul>
 <li>We never ask for your name, email, contacts, location, photos or payment details. There is no account.</li>
-<li>Your progress and settings stay on your device.</li>
+<li>Your progress and settings stay on your device. Leaderboard scores, diamonds and the skins bought with them are kept on our server.</li>
 <li>The game sends anonymous usage data so we can improve it. In the EU, UK and Switzerland only if you agree; everywhere you can turn it off.</li>
 <li>Surveys and bug reports are sent only when you send them.</li>
 <li>The free mobile version shows ads: from Google AdMob on iPhone and iPad, through Appodeal on Android. You choose whether they are personalised.</li>
@@ -46,7 +46,7 @@
 <h2 id="en-uses">What the game uses</h2>
 
 <h3>Progress and settings</h3>
-<p>Your runs, unlocked heroes, achievements progress and settings are stored only on your device. They are not sent to us.</p>
+<p>Your runs, unlocked heroes, achievements progress and settings are stored only on your device. They are not sent to us, except for the leaderboard scores and the diamond wallet described below.</p>
 
 <h3>Anonymous usage data (analytics)</h3>
 <p>To see which parts of the game work and which don't, the game sends short records of play to our own server. For example:</p>
@@ -56,7 +56,7 @@
 <li>a wave or run ended (wave reached, health left, win or loss, the enemy that ended the run, playing time), or you left a run;</li>
 <li>which screens you opened in your first three sessions;</li>
 <li>whether an ad was shown and watched;</li>
-<li>the result of a purchase, once purchases exist.</li>
+<li>the result of a purchase.</li>
 </ul>
 <p>Each record carries the game version, platform, language, device model and a random identifier the game creates on your device the first time it starts. That identifier stays on that device. It is not linked to your name, any account, your device’s advertising ID or your IP address, and we never share it.</p>
 <ul>
@@ -97,8 +97,14 @@
 <p>The Android version also includes AppsFlyer and the Meta (Facebook) SDK, through Appodeal. They measure which ad campaign led to an install and whether the game is opened again in the following days, so ad campaigns for the game can be judged. They receive your advertising ID, IP address, device information, the Google Play install referrer and the times the game is opened, under the <a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer Privacy Policy</a> and the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>. No Facebook login is used and nothing is posted to Facebook.</p>
 <p>You control this the same way: in the EEA, UK and Switzerland Appodeal’s consent form asks when the game first opens, and the advertising ID is used for personalised ads and measurement only with your consent; Settings › Support › Privacy options reopens the form (and gives the US opt-out where it applies); your device’s ad settings let you reset or delete the advertising ID.</p>
 
+<h3 id="en-leaderboard">Leaderboards</h3>
+<p>When a run counts for a leaderboard, the game sends the result to our own server: a random player identifier the game creates on your device, your nickname, the hero, the score, the wave reached, whether you won, the difficulty and a few numbers about the run. In co-op the same is stored for your partner. The leaderboard is public: other players see your nickname, hero and result. The game gives you a nickname made from the random identifier; you can change it. Please don’t use your real name.</p>
+
+<h3 id="en-wallet">Diamonds</h3>
+<p>Diamonds are the game’s currency for skins. Your diamond wallet is kept on our server under the same random player identifier: your balance, a list of the diamonds you received and spent with their dates, and the skins you bought with them. The game also creates a secret key on your device that proves the wallet is yours; the server keeps only a one-way hash of it.</p>
+
 <h3>Purchases</h3>
-<p>A one-time purchase that removes the ads is planned. Payments are handled by the App Store or Google Play. We never see your payment details; we only learn whether a purchase succeeded, so the game can unlock it.</p>
+<p>Diamond packs are bought through the store, and the store handles the payment. We never see your payment details. To credit a pack, the game sends our server the product and the store’s purchase token; the server checks the token with Google Play and keeps the token, the product, the number of diamonds, the date and your random player identifier, so each purchase is paid out exactly once.</p>
 
 <h3>Online co-op (Epic Online Services)</h3>
 <p>When you host or join an online game, the game signs in to Epic Online Services (EOS) with an anonymous identifier created for your device. No Epic account, name or email is needed. Your device’s operating system and model name (for example “Android Pixel 8”) are sent with it, and the model name is shown as its display name. To connect the two players, EOS processes your IP address and relays game traffic when a direct connection isn’t possible. Epic Games processes this under the <a href="https://www.epicgames.com/site/privacypolicy">Epic Games Privacy Policy</a>. If you only play single-player, the game doesn’t connect to EOS.</p>
@@ -116,7 +122,7 @@
 <p>After a win, the game may show Apple’s or Google’s own rating window. Your rating and review go to the store; we only see what the store shows publicly.</p>
 
 <h3 id="en-server">Our server</h3>
-<p>Usage data, surveys and bug reports go to a server we run on Cloudflare (Cloudflare Workers and D1). To deliver each request and to limit abuse, Cloudflare processes your IP address in transit. We don’t store it; we store only the two-letter country Cloudflare derives from it. Cloudflare acts as our processor under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+<p>Usage data, surveys, bug reports, leaderboard results and diamond wallets go to a server we run on Cloudflare (Cloudflare Workers and D1). To deliver each request and to limit abuse, Cloudflare processes your IP address in transit. We don’t store it; with usage data, surveys and bug reports we store only the two-letter country Cloudflare derives from it. Cloudflare acts as our processor under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
 <h3>This website</h3>
 <p>This website has no cookies, no analytics and no ads. It is hosted on GitHub Pages; GitHub may log your IP address to keep the service secure, under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Your language choice is saved in your browser only.</p>
@@ -126,6 +132,7 @@
 <thead><tr><th>Service</th><th>What</th><th>When</th></tr></thead>
 <tbody>
 <tr><td>Mindoria Studio (Cloudflare)</td><td>Usage data, survey answers, bug reports, country code</td><td>Usage data on (see above); when you send a survey or report</td></tr>
+<tr><td>Mindoria Studio (Cloudflare)</td><td>Random player identifier, nickname, run results, diamond wallet, purchase token</td><td>Leaderboards, diamonds and diamond packs</td></tr>
 <tr><td>Google AdMob</td><td>Advertising ID, IP address, device and ad interaction data</td><td>Free iPhone and iPad version</td></tr>
 <tr><td>Appodeal and its ad networks</td><td>Advertising ID, IP address, device and ad interaction data</td><td>Free Android version</td></tr>
 <tr><td>AppsFlyer, Meta</td><td>Advertising ID, IP address, device data, install referrer, app opens</td><td>Free Android version</td></tr>
@@ -142,7 +149,7 @@
 <li><strong>Usage data:</strong> your consent in the EEA, UK and Switzerland; elsewhere our legitimate interest in improving the game, with the off switch described above.</li>
 <li><strong>Surveys and bug reports:</strong> your consent, given by choosing to send them.</li>
 <li><strong>Ads and install measurement:</strong> your consent where the law requires it (Google’s or Appodeal’s consent form, iOS tracking permission); otherwise our legitimate interest in funding the free version.</li>
-<li><strong>Online co-op and purchases:</strong> needed to provide what you asked for.</li>
+<li><strong>Online co-op, leaderboards, diamonds and purchases:</strong> needed to provide what you asked for.</li>
 </ul>
 
 <h2>International transfers</h2>
@@ -158,6 +165,7 @@
 <ul>
 <li><strong>On your device:</strong> progress, settings and records waiting to be sent are deleted when you uninstall the game.</li>
 <li><strong>On our server:</strong> usage data, survey answers and bug reports are deleted automatically after at most 24 months. Because usage data is linked only to a random identifier, we can’t tell which records are yours; turning usage data off stops new ones.</li>
+<li><strong>Leaderboard and diamonds:</strong> leaderboard results, the wallet and purchase records are kept until you ask us to delete them. Write to us with your nickname as the leaderboard shows it, and the board, hero and score of one of your runs, so we can find the right records. Deleting the wallet also deletes your diamonds and the skins bought with them, and can’t be undone.</li>
 <li><strong>EOS:</strong> the anonymous EOS identifier and the device model linked to it are kept by Epic Online Services until deletion is requested.</li>
 <li><strong>AdMob, Appodeal, AppsFlyer, Meta:</strong> each keeps its data under its own retention rules; you can reset or delete your advertising ID in your device settings.</li>
 </ul>
@@ -176,14 +184,14 @@
 <!-- ============================ TÜRKÇE ============================ -->
 <article class="legal doc" lang="tr">
 <h1>Gizlilik politikası</h1>
-<p class="updated">Son güncelleme: 7 Aralık 2026</p>
+<p class="updated">Son güncelleme: 22 Aralık 2026</p>
 <p>Eggbros Together’ı (“oyun”) Mindoria Studio (“biz”) geliştirir. Aşağıdaki bilgilerin nasıl kullanılacağına biz karar veririz, yani veri sorumlusu biziz. Bu politika oyunun hangi bilgileri neden kullandığını, kimin işlediğini ve bunları nasıl kontrol edebileceğinizi açıklar. iPhone, iPad, Android, PC ve Mac sürümlerini ve bu web sitesini kapsar.</p>
 
 <section class="summary" aria-labelledby="tr-summary">
 <h2 id="tr-summary">Kısaca</h2>
 <ul>
 <li>Adınızı, e-postanızı, kişilerinizi, konumunuzu, fotoğraflarınızı ya da ödeme bilgilerinizi hiçbir zaman istemeyiz. Hesap yoktur.</li>
-<li>İlerlemeniz ve ayarlarınız cihazınızda kalır.</li>
+<li>İlerlemeniz ve ayarlarınız cihazınızda kalır. Sıralama skorları, elmaslar ve elmasla alınan skinler sunucumuzda tutulur.</li>
 <li>Oyun, geliştirebilmemiz için adsız kullanım verisi gönderir. AB, Birleşik Krallık ve İsviçre’de yalnızca onay verirseniz; her yerde kapatabilirsiniz.</li>
 <li>Anketler ve hata bildirimleri yalnızca siz gönderdiğinizde gider.</li>
 <li>Ücretsiz mobil sürüm reklam gösterir: iPhone ve iPad’de Google AdMob, Android’de Appodeal üzerinden. Kişiselleştirilip kişiselleştirilmeyeceğini siz seçersiniz.</li>
@@ -196,7 +204,7 @@
 <h2>Oyunun kullandığı bilgiler</h2>
 
 <h3>İlerleme ve ayarlar</h3>
-<p>Run’larınız, açtığınız kahramanlar, başarım ilerlemeniz ve ayarlarınız yalnızca cihazınızda saklanır, bize gönderilmez.</p>
+<p>Run’larınız, açtığınız kahramanlar, başarım ilerlemeniz ve ayarlarınız yalnızca cihazınızda saklanır; aşağıda anlatılan sıralama skorları ve elmas cüzdanı dışında bize gönderilmez.</p>
 
 <h3>Adsız kullanım verisi (analitik)</h3>
 <p>Oyunun hangi bölümlerinin işlediğini görmek için oyun, kendi sunucumuza kısa oyun kayıtları gönderir. Örneğin:</p>
@@ -206,7 +214,7 @@
 <li>bir dalganın ya da run’ın bitmesi (ulaşılan dalga, kalan can, zafer ya da yenilgi, run’ı bitiren düşman, oyun süresi) ya da run’dan ayrılmanız;</li>
 <li>ilk üç oturumunuzda açtığınız ekranlar;</li>
 <li>bir reklamın gösterilip izlenip izlenmediği;</li>
-<li>satın almalar geldiğinde, bir satın almanın sonucu.</li>
+<li>bir satın almanın sonucu.</li>
 </ul>
 <p>Her kayıt oyun sürümünü, platformu, dili, cihaz modelini ve oyunun ilk açılışta cihazınızda ürettiği rastgele bir kimliği taşır. Bu kimlik o cihazda kalır. Adınıza, herhangi bir hesaba, cihazınızın reklam kimliğine ya da IP adresinize bağlı değildir ve kimseyle paylaşılmaz.</p>
 <ul>
@@ -247,8 +255,14 @@
 <p>Android sürümü Appodeal üzerinden AppsFlyer ve Meta (Facebook) SDK’sını da içerir. Bunlar, bir kurulumu hangi reklam kampanyasının getirdiğini ve oyunun sonraki günlerde yeniden açılıp açılmadığını ölçer; böylece oyunun reklam kampanyaları değerlendirilebilir. Reklam kimliğinizi, IP adresinizi, cihaz bilgilerini, Google Play kurulum yönlendiricisini (install referrer) ve oyunun açıldığı zamanları <a href="https://www.appsflyer.com/legal/services-privacy-policy/">AppsFlyer Gizlilik Politikası</a> ve <a href="https://www.facebook.com/privacy/policy/">Meta Gizlilik Politikası</a> kapsamında alırlar. Facebook ile giriş kullanılmaz, Facebook’ta hiçbir şey paylaşılmaz.</p>
 <p>Kontrol yine sizdedir: AEA, Birleşik Krallık ve İsviçre’de Appodeal’ın onay formu oyun ilk açıldığında sorar ve reklam kimliği kişiselleştirilmiş reklam ve ölçüm için yalnızca onayınızla kullanılır; Ayarlar › Destek › Gizlilik seçenekleri formu yeniden açar (geçerli olduğu yerde ABD’deki reddetme hakkını da verir); cihazınızın reklam ayarlarından reklam kimliğini sıfırlayabilir ya da silebilirsiniz.</p>
 
+<h3 id="tr-leaderboard">Sıralamalar</h3>
+<p>Bir run sıralamaya girdiğinde oyun sonucu kendi sunucumuza gönderir: oyunun cihazınızda ürettiği rastgele bir oyuncu kimliği, takma adınız, kahraman, skor, ulaşılan dalga, kazanıp kazanmadığınız, zorluk ve run’la ilgili birkaç sayı. Co-op’ta aynı bilgiler ortağınız için de saklanır. Sıralama herkese açıktır: diğer oyuncular takma adınızı, kahramanınızı ve sonucunuzu görür. Oyun size rastgele kimlikten üretilen bir takma ad verir, bunu değiştirebilirsiniz. Lütfen gerçek adınızı kullanmayın.</p>
+
+<h3 id="tr-wallet">Elmaslar</h3>
+<p>Elmas, oyunun skin almak için kullanılan para birimidir. Elmas cüzdanınız sunucumuzda aynı rastgele oyuncu kimliğiyle tutulur: bakiyeniz, aldığınız ve harcadığınız elmasların tarihli listesi ve elmasla aldığınız skinler. Oyun ayrıca cihazınızda, cüzdanın size ait olduğunu kanıtlayan gizli bir anahtar üretir; sunucu bunun yalnızca geri çevrilemeyen özetini saklar.</p>
+
 <h3>Satın almalar</h3>
-<p>Reklamları kaldıran tek seferlik bir satın alım planlanıyor. Ödemeleri App Store ya da Google Play yürütür. Ödeme bilgilerinizi hiçbir zaman görmeyiz; oyunun kilidi açabilmesi için yalnızca satın almanın başarılı olup olmadığını öğreniriz.</p>
+<p>Elmas paketleri mağazadan alınır, ödemeyi mağaza yürütür. Ödeme bilgilerinizi hiçbir zaman görmeyiz. Paketin elmaslarını verebilmek için oyun, ürünü ve mağazanın satın alma belirtecini sunucumuza gönderir; sunucu belirteci Google Play’e sorarak doğrular ve her satın almanın tam olarak bir kez ödenmesi için belirteci, ürünü, elmas sayısını, tarihi ve rastgele oyuncu kimliğinizi saklar.</p>
 
 <h3>Online co-op (Epic Online Services)</h3>
 <p>Online bir oyun kurduğunuzda ya da katıldığınızda oyun, cihazınız için oluşturulan anonim bir kimlikle Epic Online Services’e (EOS) bağlanır. Epic hesabı, ad ya da e-posta gerekmez. Kimlikle birlikte cihazınızın işletim sistemi ve model adı (ör. “Android Pixel 8”) gönderilir, model adı görünen ad olarak kullanılır. İki oyuncuyu bağlamak için EOS IP adresinizi işler ve doğrudan bağlantı kurulamazsa oyun trafiğini aktarır. Epic Games bunları <a href="https://www.epicgames.com/site/tr/privacypolicy">Epic Games Gizlilik Politikası</a> kapsamında işler. Yalnızca tek oyunculu oynarsanız oyun EOS’a bağlanmaz.</p>
@@ -266,7 +280,7 @@
 <p>Bir zaferden sonra oyun, Apple’ın ya da Google’ın kendi değerlendirme penceresini gösterebilir. Puanınız ve yorumunuz mağazaya gider; biz yalnızca mağazanın herkese gösterdiğini görürüz.</p>
 
 <h3>Sunucumuz</h3>
-<p>Kullanım verisi, anketler ve hata bildirimleri Cloudflare üzerinde çalıştırdığımız bir sunucuya (Cloudflare Workers ve D1) gider. Her isteği iletmek ve kötüye kullanımı sınırlamak için Cloudflare IP adresinizi aktarım sırasında işler. IP adresinizi saklamayız; yalnızca Cloudflare’in ondan çıkardığı iki harfli ülke kodunu saklarız. Cloudflare bu iş için bizim adımıza veri işler (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Gizlilik Politikası</a>).</p>
+<p>Kullanım verisi, anketler, hata bildirimleri, sıralama sonuçları ve elmas cüzdanları Cloudflare üzerinde çalıştırdığımız bir sunucuya (Cloudflare Workers ve D1) gider. Her isteği iletmek ve kötüye kullanımı sınırlamak için Cloudflare IP adresinizi aktarım sırasında işler. IP adresinizi saklamayız; kullanım verisi, anket ve hata bildirimleriyle birlikte yalnızca Cloudflare’in ondan çıkardığı iki harfli ülke kodunu saklarız. Cloudflare bu iş için bizim adımıza veri işler (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Gizlilik Politikası</a>).</p>
 
 <h3>Bu web sitesi</h3>
 <p>Bu sitede çerez, analitik ve reklam yoktur. Site GitHub Pages’te barındırılır; GitHub hizmetin güvenliği için IP adresinizi kaydedebilir (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Gizlilik Bildirimi</a>). Dil seçiminiz yalnızca tarayıcınızda saklanır.</p>
@@ -276,6 +290,7 @@
 <thead><tr><th>Hizmet</th><th>Ne</th><th>Ne zaman</th></tr></thead>
 <tbody>
 <tr><td>Mindoria Studio (Cloudflare)</td><td>Kullanım verisi, anket cevapları, hata bildirimleri, ülke kodu</td><td>Kullanım verisi açıkken (yukarıda); anket ya da bildirim gönderdiğinizde</td></tr>
+<tr><td>Mindoria Studio (Cloudflare)</td><td>Rastgele oyuncu kimliği, takma ad, run sonuçları, elmas cüzdanı, satın alma belirteci</td><td>Sıralamalar, elmaslar ve elmas paketleri</td></tr>
 <tr><td>Google AdMob</td><td>Reklam kimliği, IP adresi, cihaz ve reklam etkileşimi verileri</td><td>Ücretsiz iPhone ve iPad sürümü</td></tr>
 <tr><td>Appodeal ve reklam ağları</td><td>Reklam kimliği, IP adresi, cihaz ve reklam etkileşimi verileri</td><td>Ücretsiz Android sürümü</td></tr>
 <tr><td>AppsFlyer, Meta</td><td>Reklam kimliği, IP adresi, cihaz verileri, kurulum yönlendiricisi, oyunun açılışları</td><td>Ücretsiz Android sürümü</td></tr>
@@ -292,7 +307,7 @@
 <li><strong>Kullanım verisi:</strong> AEA, Birleşik Krallık ve İsviçre’de açık rızanız; diğer bölgelerde oyunu geliştirmekteki meşru menfaatimiz, yukarıdaki kapatma anahtarıyla birlikte.</li>
 <li><strong>Anketler ve hata bildirimleri:</strong> göndermeyi seçerek verdiğiniz rıza.</li>
 <li><strong>Reklamlar ve kurulum ölçümü:</strong> yasanın gerektirdiği yerde rızanız (Google’ın ya da Appodeal’ın onay formu, iOS izleme izni); diğer yerlerde ücretsiz sürümü finanse etmekteki meşru menfaatimiz.</li>
-<li><strong>Online co-op ve satın almalar:</strong> istediğiniz hizmeti sunmak için gereklidir.</li>
+<li><strong>Online co-op, sıralamalar, elmaslar ve satın almalar:</strong> istediğiniz hizmeti sunmak için gereklidir.</li>
 </ul>
 
 <h2>Yurt dışına aktarım</h2>
@@ -308,6 +323,7 @@
 <ul>
 <li><strong>Cihazınızda:</strong> ilerleme, ayarlar ve gönderilmeyi bekleyen kayıtlar oyunu kaldırdığınızda silinir.</li>
 <li><strong>Sunucumuzda:</strong> kullanım verisi, anket cevapları ve hata bildirimleri en geç 24 ay sonra kendiliğinden silinir. Kullanım verisi yalnızca rastgele bir kimliğe bağlı olduğu için hangi kayıtların size ait olduğunu bilemeyiz; kullanım verisini kapatmak yenilerini durdurur.</li>
+<li><strong>Sıralama ve elmaslar:</strong> sıralama sonuçları, cüzdan ve satın alma kayıtları silinmelerini isteyene kadar tutulur. Doğru kayıtları bulabilmemiz için takma adınızı sıralamada göründüğü gibi ve bir run’ınızın sıralamasını, kahramanını ve skorunu yazın. Cüzdanı silmek elmaslarınızı ve onlarla alınan skinleri de siler ve geri alınamaz.</li>
 <li><strong>EOS:</strong> anonim EOS kimliği ve ona bağlı cihaz modeli, silinmesi istenene kadar Epic Online Services’te tutulur.</li>
 <li><strong>AdMob, Appodeal, AppsFlyer, Meta:</strong> her biri verilerini kendi saklama kurallarıyla tutar; reklam kimliğinizi cihaz ayarlarından sıfırlayabilir ya da silebilirsiniz.</li>
 </ul>
