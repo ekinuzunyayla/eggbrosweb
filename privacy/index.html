@@ -33,7 +33,7 @@
 <h2 id="en-summary">The short version</h2>
 <ul>
 <li>We never ask for your name, email, contacts, location, photos or payment details. There is no account.</li>
-<li>Your progress and settings stay on your device. Leaderboard scores, diamonds and the skins bought with them are kept on our server.</li>
+<li>Your progress and settings stay on your device, unless you link Google Play Games: then your progress is also kept on our server so you can get it back. Leaderboard scores, diamonds and the skins bought with them are kept on our server.</li>
 <li>The game sends anonymous usage data so we can improve it. In the EU, UK and Switzerland only if you agree; everywhere you can turn it off.</li>
 <li>Surveys and bug reports are sent only when you send them.</li>
 <li>The free mobile version offers ads from Google AdMob, which you watch only if you choose to. You choose whether they are personalised.</li>
@@ -45,7 +45,8 @@
 <h2 id="en-uses">What the game uses</h2>
 
 <h3>Progress and settings</h3>
-<p>Your runs, unlocked heroes, achievements progress and settings are stored only on your device. They are not sent to us, except for the leaderboard scores and the diamond wallet described below.</p>
+<p>Your runs, unlocked heroes, achievements progress and settings are stored on your device. They are not sent to us, except for the leaderboard scores and the diamond wallet described below and, when your wallet is linked to Google Play Games, your progress.</p>
+<p>With that link, versions of the game that offer it keep a copy of your progress on our server next to your wallet: unlocked heroes and their levels, achievements, difficulty steps, records, play counters and your last 200 runs. It comes back after a reinstall or on a new phone. Settings and an unfinished run stay on your device.</p>
 
 <h3>Anonymous usage data (analytics)</h3>
 <p>To see which parts of the game work and which don't, the game sends short records of play to our own server. For example:</p>
@@ -99,7 +100,7 @@
 
 <h3 id="en-wallet">Diamonds</h3>
 <p>Diamonds are the game’s currency for skins. Your diamond wallet is kept on our server under the same random player identifier: your balance, a list of the diamonds you received and spent with their dates, and the skins you bought with them. The game also creates a secret key on your device that proves the wallet is yours; the server keeps only a one-way hash of it.</p>
-<p><strong>Google Play Games link (Android):</strong> in versions of the game that offer it, the wallet can be linked to your Google Play Games account, so your diamonds come back after a reinstall or on a new phone. This happens when you press the link button in the store, or by itself when you are signed in to Play Games and the wallet on your device is empty and not linked yet. The game gets a one-time code from Google and sends it to our server, which uses it to ask Google for your Play Games player ID. We store only a one-way hash of that ID with your wallet; the code is not stored, and we don’t receive your name, email address or friends. If you confirm merging two wallets, their diamonds, skins and purchase records are joined into one.</p>
+<p><strong>Google Play Games link (Android):</strong> in versions of the game that offer it, the wallet can be linked to your Google Play Games account, so your diamonds and progress come back after a reinstall or on a new phone. This happens when you press the link button in the store or in Settings, or by itself when you are signed in to Play Games and the wallet on your device is empty and not linked yet. The game gets a one-time code from Google and sends it to our server, which uses it to ask Google for your Play Games player ID. We store only a one-way hash of that ID with your wallet; the code is not stored, and we don’t receive your name, email address or friends. If you confirm merging two wallets, their diamonds, skins and purchase records are joined into one.</p>
 
 <h3>Purchases</h3>
 <p>Diamond packs are bought through the store, and the store handles the payment. We never see your payment details. To credit a pack, the game sends our server the product and the store’s purchase token; the server checks the token with Google Play and keeps the token, the product, the number of diamonds, the date and your random player identifier, so each purchase is paid out exactly once.</p>
@@ -130,7 +131,7 @@
 <thead><tr><th>Service</th><th>What</th><th>When</th></tr></thead>
 <tbody>
 <tr><td>Mindoria Studio (Cloudflare)</td><td>Usage data, survey answers, bug reports, country code</td><td>Usage data on (see above); when you send a survey or report</td></tr>
-<tr><td>Mindoria Studio (Cloudflare)</td><td>Random player identifier, nickname, run results, diamond wallet, purchase token, hash of the Play Games player ID (if linked)</td><td>Leaderboards, diamonds and diamond packs</td></tr>
+<tr><td>Mindoria Studio (Cloudflare)</td><td>Random player identifier, nickname, run results, diamond wallet, purchase token, hash of the Play Games player ID and game progress (if linked)</td><td>Leaderboards, diamonds and diamond packs</td></tr>
 <tr><td>Google AdMob</td><td>Advertising ID, IP address, device and ad interaction data</td><td>Free mobile version</td></tr>
 <tr><td>Appodeal and its ad networks, AppsFlyer, Meta</td><td>Advertising ID, IP address, device and ad interaction data, install referrer, app opens</td><td>Older Android versions only</td></tr>
 <tr><td>Epic Games (EOS)</td><td>Anonymous device identifier, OS and device model, IP address</td><td>Online co-op</td></tr>
@@ -162,7 +163,7 @@
 <ul>
 <li><strong>On your device:</strong> progress, settings and records waiting to be sent are deleted when you uninstall the game.</li>
 <li><strong>On our server:</strong> usage data, survey answers and bug reports are deleted automatically after at most 24 months. Because usage data is linked only to a random identifier, we can’t tell which records are yours; turning usage data off stops new ones.</li>
-<li><strong>Leaderboard and diamonds:</strong> leaderboard results, the wallet, its Play Games link and purchase records are kept until you ask us to delete them. Write to us with your nickname as the leaderboard shows it, and the board, hero and score of one of your runs, so we can find the right records. Deleting the wallet also deletes your diamonds and the skins bought with them, and can’t be undone.</li>
+<li><strong>Leaderboard and diamonds:</strong> leaderboard results, the wallet, its Play Games link, the progress kept with it and purchase records are kept until you ask us to delete them. Write to us with your nickname as the leaderboard shows it, and the board, hero and score of one of your runs, so we can find the right records. Deleting the wallet also deletes your diamonds, the skins bought with them and the progress kept on our server, and can’t be undone.</li>
 <li><strong>EOS:</strong> the anonymous EOS identifier and the device model linked to it are kept by Epic Online Services until deletion is requested.</li>
 <li><strong>AdMob (and Appodeal, AppsFlyer and Meta in older Android versions):</strong> each keeps its data under its own retention rules; you can reset or delete your advertising ID in your device settings.</li>
 </ul>
@@ -188,7 +189,7 @@
 <h2 id="tr-summary">Kısaca</h2>
 <ul>
 <li>Adınızı, e-postanızı, kişilerinizi, konumunuzu, fotoğraflarınızı ya da ödeme bilgilerinizi hiçbir zaman istemeyiz. Hesap yoktur.</li>
-<li>İlerlemeniz ve ayarlarınız cihazınızda kalır. Sıralama skorları, elmaslar ve elmasla alınan skinler sunucumuzda tutulur.</li>
+<li>İlerlemeniz ve ayarlarınız cihazınızda kalır; Google Play Games’e bağlarsanız ilerlemeniz geri alabilmeniz için sunucumuzda da tutulur. Sıralama skorları, elmaslar ve elmasla alınan skinler sunucumuzda tutulur.</li>
 <li>Oyun, geliştirebilmemiz için adsız kullanım verisi gönderir. AB, Birleşik Krallık ve İsviçre’de yalnızca onay verirseniz; her yerde kapatabilirsiniz.</li>
 <li>Anketler ve hata bildirimleri yalnızca siz gönderdiğinizde gider.</li>
 <li>Ücretsiz mobil sürümde Google AdMob reklamları vardır ve yalnızca siz isterseniz izlenir. Kişiselleştirilip kişiselleştirilmeyeceğini siz seçersiniz.</li>
@@ -200,7 +201,8 @@
 <h2>Oyunun kullandığı bilgiler</h2>
 
 <h3>İlerleme ve ayarlar</h3>
-<p>Run’larınız, açtığınız kahramanlar, başarım ilerlemeniz ve ayarlarınız yalnızca cihazınızda saklanır; aşağıda anlatılan sıralama skorları ve elmas cüzdanı dışında bize gönderilmez.</p>
+<p>Run’larınız, açtığınız kahramanlar, başarım ilerlemeniz ve ayarlarınız cihazınızda saklanır; aşağıda anlatılan sıralama skorları, elmas cüzdanı ve cüzdanınız Google Play Games’e bağlıysa ilerlemeniz dışında bize gönderilmez.</p>
+<p>Bu bağlantı varsa, bunu sunan oyun sürümleri ilerlemenizin bir kopyasını cüzdanınızla birlikte sunucumuzda tutar: açtığınız kahramanlar ve seviyeleri, başarımlar, zorluk basamakları, rekorlar, oyun sayaçları ve son 200 run’ınız. Oyunu yeniden kurunca ya da telefon değiştirince geri gelir. Ayarlar ve yarım kalan run cihazınızda kalır.</p>
 
 <h3>Adsız kullanım verisi (analitik)</h3>
 <p>Oyunun hangi bölümlerinin işlediğini görmek için oyun, kendi sunucumuza kısa oyun kayıtları gönderir. Örneğin:</p>
@@ -254,7 +256,7 @@
 
 <h3 id="tr-wallet">Elmaslar</h3>
 <p>Elmas, oyunun skin almak için kullanılan para birimidir. Elmas cüzdanınız sunucumuzda aynı rastgele oyuncu kimliğiyle tutulur: bakiyeniz, aldığınız ve harcadığınız elmasların tarihli listesi ve elmasla aldığınız skinler. Oyun ayrıca cihazınızda, cüzdanın size ait olduğunu kanıtlayan gizli bir anahtar üretir; sunucu bunun yalnızca geri çevrilemeyen özetini saklar.</p>
-<p><strong>Google Play Games bağlantısı (Android):</strong> bunu sunan oyun sürümlerinde cüzdan Google Play Games hesabınıza bağlanabilir; böylece oyunu yeniden kurunca ya da telefon değiştirince elmaslarınız geri gelir. Bağlantı, mağazadaki bağlama düğmesine bastığınızda ya da Play Games’e giriş yapmışsanız ve cihazınızdaki cüzdan boş ve henüz bağlanmamışsa kendiliğinden kurulur. Oyun Google’dan tek kullanımlık bir kod alıp sunucumuza gönderir; sunucu bununla Google’a Play Games oyuncu kimliğinizi sorar. Cüzdanınızla birlikte bu kimliğin yalnızca geri çevrilemeyen özetini saklarız; kod saklanmaz, adınızı, e-posta adresinizi ya da arkadaşlarınızı almayız. İki cüzdanı birleştirmeyi onaylarsanız elmasları, skinleri ve satın alma kayıtları tek cüzdanda toplanır.</p>
+<p><strong>Google Play Games bağlantısı (Android):</strong> bunu sunan oyun sürümlerinde cüzdan Google Play Games hesabınıza bağlanabilir; böylece oyunu yeniden kurunca ya da telefon değiştirince elmaslarınız ve ilerlemeniz geri gelir. Bağlantı, mağazadaki ya da Ayarlar’daki bağlama düğmesine bastığınızda ya da Play Games’e giriş yapmışsanız ve cihazınızdaki cüzdan boş ve henüz bağlanmamışsa kendiliğinden kurulur. Oyun Google’dan tek kullanımlık bir kod alıp sunucumuza gönderir; sunucu bununla Google’a Play Games oyuncu kimliğinizi sorar. Cüzdanınızla birlikte bu kimliğin yalnızca geri çevrilemeyen özetini saklarız; kod saklanmaz, adınızı, e-posta adresinizi ya da arkadaşlarınızı almayız. İki cüzdanı birleştirmeyi onaylarsanız elmasları, skinleri ve satın alma kayıtları tek cüzdanda toplanır.</p>
 
 <h3>Satın almalar</h3>
 <p>Elmas paketleri mağazadan alınır, ödemeyi mağaza yürütür. Ödeme bilgilerinizi hiçbir zaman görmeyiz. Paketin elmaslarını verebilmek için oyun, ürünü ve mağazanın satın alma belirtecini sunucumuza gönderir; sunucu belirteci Google Play’e sorarak doğrular ve her satın almanın tam olarak bir kez ödenmesi için belirteci, ürünü, elmas sayısını, tarihi ve rastgele oyuncu kimliğinizi saklar.</p>
@@ -285,7 +287,7 @@
 <thead><tr><th>Hizmet</th><th>Ne</th><th>Ne zaman</th></tr></thead>
 <tbody>
 <tr><td>Mindoria Studio (Cloudflare)</td><td>Kullanım verisi, anket cevapları, hata bildirimleri, ülke kodu</td><td>Kullanım verisi açıkken (yukarıda); anket ya da bildirim gönderdiğinizde</td></tr>
-<tr><td>Mindoria Studio (Cloudflare)</td><td>Rastgele oyuncu kimliği, takma ad, run sonuçları, elmas cüzdanı, satın alma belirteci, Play Games oyuncu kimliğinin özeti (bağlandıysa)</td><td>Sıralamalar, elmaslar ve elmas paketleri</td></tr>
+<tr><td>Mindoria Studio (Cloudflare)</td><td>Rastgele oyuncu kimliği, takma ad, run sonuçları, elmas cüzdanı, satın alma belirteci, Play Games oyuncu kimliğinin özeti ve oyun ilerlemesi (bağlandıysa)</td><td>Sıralamalar, elmaslar ve elmas paketleri</td></tr>
 <tr><td>Google AdMob</td><td>Reklam kimliği, IP adresi, cihaz ve reklam etkileşimi verileri</td><td>Ücretsiz mobil sürüm</td></tr>
 <tr><td>Appodeal ve reklam ağları, AppsFlyer, Meta</td><td>Reklam kimliği, IP adresi, cihaz ve reklam etkileşimi verileri, kurulum yönlendiricisi, oyunun açılışları</td><td>Yalnızca eski Android sürümleri</td></tr>
 <tr><td>Epic Games (EOS)</td><td>Anonim cihaz kimliği, işletim sistemi ve cihaz modeli, IP adresi</td><td>Online co-op</td></tr>
@@ -317,7 +319,7 @@
 <ul>
 <li><strong>Cihazınızda:</strong> ilerleme, ayarlar ve gönderilmeyi bekleyen kayıtlar oyunu kaldırdığınızda silinir.</li>
 <li><strong>Sunucumuzda:</strong> kullanım verisi, anket cevapları ve hata bildirimleri en geç 24 ay sonra kendiliğinden silinir. Kullanım verisi yalnızca rastgele bir kimliğe bağlı olduğu için hangi kayıtların size ait olduğunu bilemeyiz; kullanım verisini kapatmak yenilerini durdurur.</li>
-<li><strong>Sıralama ve elmaslar:</strong> sıralama sonuçları, cüzdan, Play Games bağlantısı ve satın alma kayıtları silinmelerini isteyene kadar tutulur. Doğru kayıtları bulabilmemiz için takma adınızı sıralamada göründüğü gibi ve bir run’ınızın sıralamasını, kahramanını ve skorunu yazın. Cüzdanı silmek elmaslarınızı ve onlarla alınan skinleri de siler ve geri alınamaz.</li>
+<li><strong>Sıralama ve elmaslar:</strong> sıralama sonuçları, cüzdan, Play Games bağlantısı, onunla tutulan ilerleme ve satın alma kayıtları silinmelerini isteyene kadar tutulur. Doğru kayıtları bulabilmemiz için takma adınızı sıralamada göründüğü gibi ve bir run’ınızın sıralamasını, kahramanını ve skorunu yazın. Cüzdanı silmek elmaslarınızı, onlarla alınan skinleri ve sunucumuzdaki ilerlemenizi de siler ve geri alınamaz.</li>
 <li><strong>EOS:</strong> anonim EOS kimliği ve ona bağlı cihaz modeli, silinmesi istenene kadar Epic Online Services’te tutulur.</li>
 <li><strong>AdMob (eski Android sürümlerinde ayrıca Appodeal, AppsFlyer ve Meta):</strong> her biri verilerini kendi saklama kurallarıyla tutar; reklam kimliğinizi cihaz ayarlarından sıfırlayabilir ya da silebilirsiniz.</li>
 </ul>
